@@ -1,0 +1,7 @@
+{
+  "ml_prep_sec": 18.4,
+  "lr_train_sec": 21.6,
+  "gbt_train_sec": 32.6,
+  "gbt_eval_sec": 15.2,
+  "ml_viz_sec": 1.4
+}

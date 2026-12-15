@@ -1,0 +1,4 @@
+Cleaning Rule (Cumulative),Rows Kept,Rows Removed,% Raw Retained
+1. Raw ingested dataset,197399821,0,100.0
+2. Valid label & assigned day_id,197399821,0,100.0
+3. Exact full-row deduplication,197388551,11270,99.994

@@ -1,0 +1,4 @@
+Model,Features,Train Rows,ROC-AUC,PR-AUC,LogLoss,Train Sec
+0. Baseline (Mean CTR),None (Constant Prior),155286235,0.5,0.0321,0.14184,0.0
+"1. Logistic Regression (Wide Sparse, Calibrated)",26 Num + 2^16 Hashed Cat,5505447,0.7572,0.118,0.12751,21.6
+"2. GBDT (Dense Numerics, Calibrated)",26 Log1p + IsNa,5505447,0.6886,0.073,0.13533,32.6
